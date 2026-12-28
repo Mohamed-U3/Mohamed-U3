@@ -12,9 +12,6 @@
   <a href="https://x.com/mmyrali" target="_blank">
     <img src="https://img.shields.io/badge/X_(@mmyrali)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
   </a>
-  <a href="https://fb.com/mmyrali" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
   <a href="mailto:engineer.mo.u3@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -33,13 +30,13 @@
 
 ### 👋 About Me
 
-I'm **Mohamed Yousry Ragab**, an **Embedded Systems & Hardware Design Engineer** at **Arab International Optronics** based in Egypt. I enjoy working across the full hardware–software stack—from designing multi-layer **KiCad PCBs** and power-electronics circuits to writing **real-time bare-metal / FreeRTOS firmware** and building **IoT, AI, and Rust** software.
+I'm **Mohamed Yousry Ragab**, an **Embedded Systems & Hardware Design Engineer** at **Arab International Optronics** based in Egypt. I work across the full hardware–software stack—taking products from schematic capture, SPICE simulation, and multi-layer **KiCad PCB** layout through **real-time bare-metal / FreeRTOS firmware**, **IoT systems**, and **native Rust / Python** tooling.
 
-- 🔧 **Hardware & PCB Design:** Custom schematics, power electronics (BMS, H-bridges, MOSFET gate drivers, laser drivers), and SPICE simulations in **KiCad** & **LTspice**.
-- ⚙️ **Embedded Firmware:** Real-time control, PID loops, bare-metal drivers, and wireless protocols on **STM32**, **ESP32**, and **AVR** with **C/C++** & **FreeRTOS**.
-- 🏠 **IoT & Smart Systems:** Home Assistant integrations, MQTT auto-discovery, ESP-NOW wearables, and OTA-enabled connected devices.
-- 🎥 **Sharing Knowledge:** Creating hands-on electronics and embedded tutorials on [**@ArduinoWithU3**](https://www.youtube.com/@ArduinoWithU3).
-- ⚡ **Fun Fact:** *C++ is still better than Python — though Rust is making things interesting* 😂
+- 🔧 **Hardware & PCB Design:** Power electronics (24V MOSFET H-bridges, active-balancing Li-Ion BMS, laser diode drivers), schematics, PCB layout, and circuit simulation in **KiCad** & **LTspice**.
+- ⚙️ **Embedded Firmware:** Deterministic real-time control, closed-loop PID, bare-metal drivers, and wireless protocols on **STM32**, **ESP32**, and **AVR** with **C/C++** & **FreeRTOS**.
+- 🏠 **IoT & Connected Products:** Production Home Assistant MQTT integrations, resilient Wi-Fi failover, live WebSocket UIs, ESP-NOW wearables, and dual OTA updates.
+- 🎥 **Technical Education:** Publishing hands-on electronics and embedded engineering tutorials on [**@ArduinoWithU3**](https://www.youtube.com/@ArduinoWithU3).
+- 🎯 **Engineering Philosophy:** *Pick the right tool for the layer—deterministic C/C++ on silicon, clean KiCad layouts on copper, and memory-safe Rust or Python on the host.*
 
 ---
 
@@ -49,37 +46,37 @@ I'm **Mohamed Yousry Ragab**, an **Embedded Systems & Hardware Design Engineer**
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mohamed-U3/Haptic"><strong>🦯 Haptic — Assistive Wearable</strong></a><br/>
-      Multi-MCU wearable for blind &amp; visually impaired users: 3D-printed headset (<code>ESP32-S3</code>, 3× <code>VL53L0X</code> ToF, <code>MPU6050</code>, <code>ESP32-CAM</code>) paired over <code>ESP-NOW</code> with a LILYGO T-Watch for real-time haptic &amp; voice alerts.<br/><br/>
-      <code>C++</code> <code>ESP32-S3</code> <code>ESP-NOW</code> <code>IoT</code>
+      Multi-MCU wearable for visually impaired users: 3D-printed headset (<code>ESP32-S3</code>, 3× <code>VL53L0X</code> ToF, <code>MPU6050</code> fall detection, <code>ESP32-CAM</code>) paired over low-latency <code>ESP-NOW</code> with a LILYGO T-Watch for real-time haptic &amp; voice alerts.<br/><br/>
+      <code>C++</code> <code>ESP32-S3</code> <code>ESP-NOW</code> <code>Wearable</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mohamed-U3/Autotracking-with-camera"><strong>🎯 Camera Auto-Tracking System</strong></a><br/>
-      Real-time object tracking platform powered by <code>STM32F103</code> (Blue Pill), stepper motors, <code>FreeRTOS</code> task management, and closed-loop <code>PID</code> motor control.<br/><br/>
+      Real-time pan/tilt object-tracking platform built on a 72 MHz <code>STM32F103C8T6</code> driving dual NEMA 17 steppers (<code>A4988</code>/<code>DRV8825</code>) with <code>FreeRTOS</code> task scheduling and closed-loop <code>PID</code> control.<br/><br/>
       <code>C++</code> <code>STM32</code> <code>FreeRTOS</code> <code>PID</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mohamed-U3/HomeAssistance_ESP32C3Mini_Firmware"><strong>🏠 Home Assistant ESP32-C3 Relay Firmware</strong></a><br/>
-      Production-ready firmware for an 8-channel <code>ESP32-C3-MINI</code> relay board with Home Assistant MQTT Auto-Discovery, live WebSocket Web UI, NVS persistence, Wi-Fi failover, and OTA updates.<br/><br/>
-      <code>C++</code> <code>ESP32-C3</code> <code>MQTT</code> <code>Home Assistant</code>
+      8-channel <code>ESP32-C3-MINI</code> smart relay firmware with MQTT Auto-Discovery, <code>15s</code> LWT availability, non-blocking FreeRTOS broker probe, WebSocket Web UI, NVS persistence, auto Wi-Fi failover portal, and dual OTA.<br/><br/>
+      <code>C++</code> <code>ESP32-C3</code> <code>MQTT</code> <code>FreeRTOS</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mohamed-U3/H-bridge-PCB"><strong>⚡ MOSFET H-Bridge PCB</strong></a><br/>
-      Custom high-power MOSFET H-Bridge motor driver board with <code>IR2110</code> high/low-side gate drivers, designed from schematic to PCB layout in KiCad.<br/><br/>
+      <a href="https://github.com/Mohamed-U3/H-bridge-PCB"><strong>⚡ 24V MOSFET H-Bridge Motor Driver PCB</strong></a><br/>
+      Bidirectional DC motor driver PCB (<code>v2.1</code>) designed in KiCad with high-current <code>IRLZ44N</code> MOSFETs (47A / 55V / 22mΩ), dual <code>IR2110</code> gate drivers, and onboard 24V → 15V/5V regulation.<br/><br/>
       <code>KiCad</code> <code>PCB</code> <code>IR2110</code> <code>Power Electronics</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mohamed-U3/3S-parallel-Lithium-ion-Battery-charging-circuit"><strong>🔋 3S Li-Ion Charger &amp; BMS Circuit</strong></a><br/>
-      Custom 3-series parallel Lithium-ion (18650) charging and battery management hardware design in KiCad, architected for multi-cell balancing.<br/><br/>
+      <a href="https://github.com/Mohamed-U3/3S-parallel-Lithium-ion-Battery-charging-circuit"><strong>🔋 Modular Li-Ion Charger &amp; Active BMS</strong></a><br/>
+      Complete KiCad battery management design combining a <code>BQ24090</code> charger, <code>XB8889D</code> fault protection, and an inductor-based active cell balancer for safe multi-cell Li-Ion packs.<br/><br/>
       <code>KiCad</code> <code>BMS</code> <code>Li-Ion</code> <code>Hardware</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mohamed-U3/U3Picasa"><strong>🖼️ U3Picasa</strong></a><br/>
-      Fast, lightweight, cross-platform desktop image viewer inspired by classic Picasa 3, written from scratch in Rust.<br/><br/>
-      <code>Rust</code> <code>Desktop</code> <code>Linux</code> <code>macOS</code>
+      <a href="https://github.com/Mohamed-U3/U3Picasa"><strong>🖼️ U3Picasa — Native Rust Image Viewer</strong></a><br/>
+      Single ~12 MB native Rust photo organizer &amp; smoked-glass viewer (zero Electron) scrolling 100,000+ photos at 60–144 FPS using <code>rayon</code>, SQLite WAL + FTS5 search, SIMD thumbnails, and non-destructive edits.<br/><br/>
+      <code>Rust</code> <code>SQLite</code> <code>SIMD</code> <code>Cross-Platform</code>
     </td>
   </tr>
 </table>
