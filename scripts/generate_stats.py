@@ -39,7 +39,6 @@ LANGUAGE_COLORS = {
 GRAPHQL_QUERY = """
 query($login: String!) {
   user(login: $login) {
-    followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
       nodes {
@@ -106,7 +105,6 @@ def build_svg(data: dict) -> str:
     total_repos = user["repositories"]["totalCount"]
     total_stars = sum(r["stargazerCount"] for r in repos)
     total_forks = sum(r["forkCount"] for r in repos)
-    followers = user["followers"]["totalCount"]
 
     contrib = user["contributionsCollection"]
     yearly_contribs = (
@@ -168,12 +166,11 @@ def build_svg(data: dict) -> str:
         ("Total Stars Earned", str(total_stars), "#facc15"),
         ("Contributions (Past Year)", str(yearly_contribs), "#34d399"),
         ("Total Forks", str(total_forks), "#a78bfa"),
-        ("GitHub Followers", str(followers), "#f472b6"),
     ]
 
     stats_svg_rows = []
     for idx, (label, value, dot_color) in enumerate(stats_rows):
-        y = 66 + idx * 26
+        y = 74 + idx * 32
         stats_svg_rows.append(
             f'    <circle cx="42" cy="{y - 4}" r="3.5" fill="{dot_color}" />\n'
             f'    <text x="56" y="{y}" fill="#cbd5e1" font-family="\'Segoe UI\', Ubuntu, Arial, sans-serif" font-size="13" font-weight="500">{label}</text>\n'

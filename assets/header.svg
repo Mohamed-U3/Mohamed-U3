@@ -72,9 +72,6 @@
       fill: #34d399;
       animation: blinkVia 3s ease-in-out infinite;
     }
-    .cursor {
-      animation: blinkCursor 1.1s steps(2, start) infinite;
-    }
     @keyframes flow {
       from { stroke-dashoffset: 268; }
       to { stroke-dashoffset: 0; }
@@ -82,10 +79,6 @@
     @keyframes blinkVia {
       0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
-    }
-    @keyframes blinkCursor {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
     }
   </style>
 
@@ -201,10 +194,7 @@
       <tspan fill="#38bdf8" font-weight="600"> @ Arab International Optronics</tspan>
     </text>
 
-    <!-- Terminal Tagline -->
-    <text x="0" y="130" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-      <tspan fill="#34d399">&gt;_</tspan> Bare-metal silicon, custom KiCad PCBs, smart IoT &amp; Rust apps
-      <tspan class="cursor" fill="#38bdf8">█</tspan>
-    </text>
+    <!-- Focus Line -->
+    <text x="0" y="130" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">STM32 &amp; ESP32 firmware · KiCad PCBs · Power electronics · Rust</text>
   </g>
 </svg>
