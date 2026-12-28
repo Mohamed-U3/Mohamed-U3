@@ -3,11 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mohamed-u3">LinkedIn</a> ·
-  <a href="https://www.youtube.com/@ArduinoWithU3">YouTube (@ArduinoWithU3)</a> ·
-  <a href="https://x.com/mmyrali">X (@mmyrali)</a> ·
-  <a href="mailto:engineer.mo.u3@gmail.com">Email</a> ·
-  <a href="https://drive.google.com/file/d/1tVv1Lu00eQRbBPdc9qmouGpFTJU11Axw/view?usp=drive_link">Resume / CV</a>
+  <a href="https://linkedin.com/in/mohamed-u3" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+  </a>
+  <a href="https://www.youtube.com/@ArduinoWithU3" target="_blank">
+    <img src="https://img.shields.io/badge/ArduinoWithU3-0f172a?style=flat-square&logo=youtube&logoColor=f87171" alt="YouTube" />
+  </a>
+  <a href="https://x.com/mmyrali" target="_blank">
+    <img src="https://img.shields.io/badge/@mmyrali-0f172a?style=flat-square&logo=x&logoColor=e2e8f0" alt="X" />
+  </a>
+  <a href="mailto:engineer.mo.u3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=34d399" alt="Email" />
+  </a>
+  <a href="https://drive.google.com/file/d/1tVv1Lu00eQRbBPdc9qmouGpFTJU11Axw/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-0f172a?style=flat-square&logo=googledrive&logoColor=38bdf8" alt="Resume / CV" />
+  </a>
 </p>
 
 ---
