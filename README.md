@@ -100,8 +100,7 @@ I'm **Mohamed Yousry Ragab**, an **Embedded Systems & Hardware Design Engineer**
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Mohamed-U3&show_icons=true&theme=tokyonight&bg_color=0f172a&border_color=1e293b&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" alt="Mohamed-U3 GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-U3&layout=compact&theme=tokyonight&bg_color=0f172a&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+  <img src="./assets/stats.svg" alt="Mohamed-U3 GitHub Overview and Most Used Languages" width="100%" />
 </p>
 
 <p align="center">
