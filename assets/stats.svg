@@ -27,7 +27,7 @@
     <text x="412" y="106" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">36</text>
     <circle cx="42" cy="134" r="3.5" fill="#34d399" />
     <text x="56" y="138" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="13" font-weight="500">Contributions (Past Year)</text>
-    <text x="412" y="138" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">150</text>
+    <text x="412" y="138" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">156</text>
     <circle cx="42" cy="166" r="3.5" fill="#a78bfa" />
     <text x="56" y="170" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="13" font-weight="500">Total Forks</text>
     <text x="412" y="170" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">8</text>
@@ -42,11 +42,11 @@
   <!-- Stacked Language Bar -->
   <rect x="482" y="62" width="382" height="10" rx="5" fill="#1e293b" />
   <g clip-path="url(#barClip)">
-    <rect x="482.00" y="62" width="303.65" height="10" fill="#38bdf8" />
-    <rect x="785.65" y="62" width="27.68" height="10" fill="#f472b6" />
-    <rect x="813.33" y="62" width="22.98" height="10" fill="#fb923c" />
-    <rect x="836.31" y="62" width="12.90" height="10" fill="#34d399" />
-    <rect x="849.21" y="62" width="11.65" height="10" fill="#facc15" />
+    <rect x="482.00" y="62" width="303.35" height="10" fill="#38bdf8" />
+    <rect x="785.35" y="62" width="27.66" height="10" fill="#f472b6" />
+    <rect x="813.01" y="62" width="22.96" height="10" fill="#fb923c" />
+    <rect x="835.96" y="62" width="12.89" height="10" fill="#34d399" />
+    <rect x="848.86" y="62" width="12.01" height="10" fill="#facc15" />
     <rect x="860.87" y="62" width="3.13" height="10" fill="#a78bfa" />
   </g>
 
@@ -54,7 +54,7 @@
   <g>
     <circle cx="487" cy="100" r="4.5" fill="#38bdf8" />
     <text x="500" y="104" fill="#e2e8f0" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="13" font-weight="600">C</text>
-    <text x="654" y="104" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">79.5%</text>
+    <text x="654" y="104" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">79.4%</text>
     <circle cx="683" cy="100" r="4.5" fill="#f472b6" />
     <text x="696" y="104" fill="#e2e8f0" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="13" font-weight="600">C++</text>
     <text x="850" y="104" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">7.2%</text>
